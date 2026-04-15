@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-DIMC040903HTCZYRA8
+DIMC040903HTCZYRA8
